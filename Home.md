@@ -1,0 +1,2 @@
+Welcome to the Kim- wiki!
+Kim is known as Namatovu Winnie kimbugwe, she is the CEO of kim Tech company, she is 21 years old,  full stack developer /front end developer that what she can do most and best. 
